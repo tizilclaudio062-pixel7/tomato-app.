@@ -1,0 +1,2 @@
+{ "expo": { "name": "Tomato", "slug": "tomato-app", "version": "1.0.0", "orientation": "portrait",
+  "userInterfaceStyle": "dark", "android": { "package": "com.seuapp.tomato" } } }
